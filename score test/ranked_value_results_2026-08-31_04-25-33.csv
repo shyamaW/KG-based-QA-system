@@ -1,0 +1,58 @@
+﻿Question,"Original Cypher","Final Cypher","Invalid Value",Label,Property,Variable,Location,"Candidate Value",Rank,Selected,"Ranking Method","Final Score","Lexical Score","Semantic Score","Hybrid Score","Sequence Score","Token Score","Substring Score","Prefix Score","Matched By","Suggestion Rank","Suggestion Index","Previous Mapping Match",Source,"Selection Reason"
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,kekulu_bonchi,1,TRUE,LEXICAL,83.871,0.83871,0.832863,0.667742,0.83871,0.5,1,0,LEXICAL|SEMANTIC,2,1,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,vine_type__kekulu_bonchi,2,FALSE,LEXICAL,80.9524,0.809524,0.913614,0.161905,0.809524,0,0,0,LEXICAL|SEMANTIC,1,0,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,bil_kekulu_bonchi,3,FALSE,LEXICAL,80,0.8,0.764903,0.16,0.8,0,0,0,LEXICAL|SEMANTIC,3,2,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,vine_type__gannoruwa_bil,4,FALSE,LEXICAL,42.8571,0.428571,0.525264,0.085714,0.428571,0,0,0,LEXICAL|SEMANTIC,5,4,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,vine_type__balangoda,5,FALSE,LEXICAL,42.1053,0.421053,0.530954,0.084211,0.421053,0,0,0,LEXICAL|SEMANTIC,4,3,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,vine_type__nil,6,FALSE,LEXICAL,37.5,0.375,0.505431,0.075,0.375,0,0,0,LEXICAL|SEMANTIC,7,6,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,hordi_green_kentucky_wonder,7,FALSE,LEXICAL,35.5556,0.355556,0.308391,0.071111,0.355556,0,0,0,LEXICAL,19,18,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,vine_type__bandarawela_green,8,FALSE,LEXICAL,34.7826,0.347826,0.517068,0.069565,0.347826,0,0,0,SEMANTIC,6,5,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,gannoruwa_bil,9,FALSE,LEXICAL,32.2581,0.322581,0.419419,0.064516,0.322581,0,0,0,SEMANTIC,10,9,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,nil_bandarawela,10,FALSE,LEXICAL,30.303,0.30303,0.416644,0.060606,0.30303,0,0,0,SEMANTIC,13,12,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,pole_bean,11,FALSE,LEXICAL,29.6296,0.296296,0.374868,0.059259,0.296296,0,0,0,SEMANTIC,17,16,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,cherokee_wax,12,FALSE,LEXICAL,26.6667,0.266667,0.361796,0.053333,0.266667,0,0,0,SEMANTIC,18,17,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,gannoruwa_green,13,FALSE,LEXICAL,24.2424,0.242424,0.399938,0.048485,0.242424,0,0,0,SEMANTIC,15,14,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,hordi_bean03hordi_pokuru,14,FALSE,LEXICAL,23.8095,0.238095,0.404789,0.047619,0.238095,0,0,0,SEMANTIC,14,13,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,bandarawela_green,15,FALSE,LEXICAL,22.8571,0.228571,0.428086,0.045714,0.228571,0,0,0,SEMANTIC,9,8,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,kappetipola_nil,16,FALSE,LEXICAL,18.1818,0.181818,0.439547,0.036364,0.181818,0,0,0,SEMANTIC,8,7,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,tomejc_mango,17,FALSE,LEXICAL,13.3333,0.133333,0.417016,0.026667,0.133333,0,0,0,SEMANTIC,12,11,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,balangoda_nil,18,FALSE,LEXICAL,12.9032,0.129032,0.376251,0.025806,0.129032,0,0,0,SEMANTIC,16,15,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
+"Question 4","MATCH (v:Variety {name: ""vine kekulu_bonchi""})
+RETURN v","MATCH (v:Variety {name: ""kekulu_bonchi""})
+RETURN v","vine kekulu_bonchi",Variety,name,v,NODE_PATTERN,green_gannoruwa,19,FALSE,LEXICAL,12.1212,0.121212,0.417619,0.024242,0.121212,0,0,0,SEMANTIC,11,10,FALSE,validator_ranked_suggestion,"Lexical ranking was used because the maximum lexical similarity (0.8387) met the threshold (0.6500)."
