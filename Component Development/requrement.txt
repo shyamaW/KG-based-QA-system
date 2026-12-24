@@ -1,1 +1,29 @@
+FROM python:3.13
 
+RUN apt-get update && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+
+#RUN pip install Flask owlready2 openai PyPDF2 python-dotenv neo4j langchain>=0.2.0 langchain-openai>=0.1.0 langchain-neo4j>=0.1.0
+RUN pip install \
+    Flask \
+    owlready2 \
+    openai \
+    PyPDF2 \
+    python-dotenv \
+    neo4j \
+    "langchain>=0.2.0" \
+    "langchain-openai>=0.1.0" \
+    "langchain-neo4j>=0.1.0" \
+    antlr4-python3-runtime==4.13.2 \
+    "sentence-transformers>=3.0.0"
+
+WORKDIR /var/www/html
+
+# Create a user to run this process
+RUN groupadd -g 2000 docker_user && useradd -u 2000 -g docker_user docker_user
+
+USER docker_user
+
+# Start Flask in the foreground
+CMD [ "python3", "-m" , "flask", "run", "--debug", "--host=0.0.0.0"]
